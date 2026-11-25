@@ -6,12 +6,12 @@
 Summary:	Library for accessing ftrace file system
 Summary(pl.UTF-8):	Biblioteka dostępu do systemu plików ftrace
 Name:		libtracefs
-Version:	1.8.3
+Version:	1.8.4
 Release:	1
 License:	LGPL v2.1
 Group:		Libraries
 Source0:	https://git.kernel.org/pub/scm/libs/libtrace/libtracefs.git/snapshot/%{name}-%{version}.tar.gz
-# Source0-md5:	00145a040c9134e47fea1d7ebfd103b5
+# Source0-md5:	0ffb21d2bb690d83d619481e02652d7a
 URL:		https://git.kernel.org/pub/scm/libs/libtrace/libtracefs.git
 %{?with_apidocs:BuildRequires:	asciidoc}
 BuildRequires:	libtraceevent-devel >= 1.8.1
