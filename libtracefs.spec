@@ -14,10 +14,11 @@ Source0:	https://git.kernel.org/pub/scm/libs/libtrace/libtracefs.git/snapshot/%{
 # Source0-md5:	0ffb21d2bb690d83d619481e02652d7a
 URL:		https://git.kernel.org/pub/scm/libs/libtrace/libtracefs.git
 %{?with_apidocs:BuildRequires:	asciidoc}
+BuildRequires:	gcc >= 5:3.2
 BuildRequires:	libtraceevent-devel >= 1.8.1
 BuildRequires:	pkgconfig
 BuildRequires:	rpm-build >= 4.6
-Requires:	libtraceevent >= 1.8.1
+Requires:	libtraceevent%{?_isa} >= 1.8.1
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
@@ -30,8 +31,8 @@ Biblioteka dostępu do systemu plików ftrace.
 Summary:	Header files for libtracefs library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki libtracefs
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	libtraceevent-devel >= 1.8.1
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	libtraceevent-devel%{?_isa} >= 1.8.1
 
 %description devel
 Header files for libtracefs library.
@@ -43,7 +44,7 @@ Pliki nagłówkowe biblioteki libtracefs.
 Summary:	Static libtracefs library
 Summary(pl.UTF-8):	Statyczna biblioteka libtracefs
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 Static libtracefs library.
